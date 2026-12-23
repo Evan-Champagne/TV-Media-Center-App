@@ -1,0 +1,7 @@
+[Desktop Entry]
+Type=Application
+Name=Media Center
+Comment=Start the media center launcher on login
+Exec=/path/to/tv-media-center/system/linux/scripts/launch-firefox.sh
+Terminal=false
+X-GNOME-Autostart-enabled=true

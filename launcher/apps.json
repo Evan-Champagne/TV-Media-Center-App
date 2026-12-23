@@ -1,0 +1,12 @@
+{
+  "apps": [
+    {
+      "id": "netflix",
+      "name": "Netflix",
+      "url": "https://www.netflix.com",
+      "icon": "assets/icons/netflix.png",
+      "background": "assets/backgrounds/netflix.jpg",
+      "accent": "#e50914"
+    }
+  ]
+}

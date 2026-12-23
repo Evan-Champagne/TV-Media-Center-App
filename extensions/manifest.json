@@ -1,0 +1,17 @@
+{
+  "manifest_version": 2,
+  "name": "Media Center Home",
+  "version": "0.0.1",
+  "description": "Return-to-launcher helper for the Linux TV Media Center.",
+  "background": {
+    "scripts": ["background.js"]
+  },
+  "content_scripts": [
+    {
+      "matches": [],
+      "js": ["content.js"],
+      "run_at": "document_idle"
+    }
+  ],
+  "permissions": ["tabs"]
+}
