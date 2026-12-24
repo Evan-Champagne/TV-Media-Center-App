@@ -1,12 +1,134 @@
 {
-  "apps": [
+  "$schema": "./apps.schema.json",
+  "rows": [
     {
-      "id": "netflix",
-      "name": "Netflix",
-      "url": "https://www.netflix.com",
-      "icon": "assets/icons/netflix.png",
-      "background": "assets/backgrounds/netflix.jpg",
-      "accent": "#e50914"
+      "id": "streaming",
+      "title": "Streaming",
+      "apps": [
+        {
+          "id": "netflix",
+          "name": "Netflix",
+          "url": "https://www.netflix.com",
+          "icon": "assets/icons/netflix.svg",
+          "background": "assets/backgrounds/netflix.svg",
+          "accent": "#E50914"
+        },
+        {
+          "id": "prime-video",
+          "name": "Prime Video",
+          "url": "https://www.primevideo.com",
+          "icon": "assets/icons/prime-video.svg",
+          "background": "assets/backgrounds/prime-video.svg",
+          "accent": "#00A8E1"
+        },
+        {
+          "id": "disney-plus",
+          "name": "Disney+",
+          "url": "https://www.disneyplus.com",
+          "icon": "assets/icons/disney-plus.svg",
+          "background": "assets/backgrounds/disney-plus.svg",
+          "accent": "#113CCF"
+        },
+        {
+          "id": "hbo-max",
+          "name": "HBO Max",
+          "url": "https://www.hbomax.com",
+          "icon": "assets/icons/hbo-max.svg",
+          "background": "assets/backgrounds/hbo-max.svg",
+          "accent": "#5822B4"
+        },
+        {
+          "id": "crave",
+          "name": "Crave",
+          "url": "https://www.crave.ca",
+          "icon": "assets/icons/crave.svg",
+          "background": "assets/backgrounds/crave.svg",
+          "accent": "#0AB1F0"
+        },
+        {
+          "id": "hulu",
+          "name": "Hulu",
+          "url": "https://www.hulu.com",
+          "icon": "assets/icons/hulu.svg",
+          "background": "assets/backgrounds/hulu.svg",
+          "accent": "#1CE783"
+        },
+        {
+          "id": "apple-tv",
+          "name": "Apple TV",
+          "url": "https://tv.apple.com",
+          "icon": "assets/icons/apple-tv.svg",
+          "background": "assets/backgrounds/apple-tv.svg",
+          "accent": "#6E6E73"
+        }
+      ]
+    },
+    {
+      "id": "free",
+      "title": "Free",
+      "apps": [
+        {
+          "id": "youtube",
+          "name": "YouTube",
+          "url": "https://www.youtube.com/tv",
+          "icon": "assets/icons/youtube.svg",
+          "background": "assets/backgrounds/youtube.svg",
+          "accent": "#FF0000"
+        },
+        {
+          "id": "pluto-tv",
+          "name": "Pluto TV",
+          "url": "https://pluto.tv",
+          "icon": "assets/icons/pluto-tv.svg",
+          "background": "assets/backgrounds/pluto-tv.svg",
+          "accent": "#FFD200"
+        },
+        {
+          "id": "tubi",
+          "name": "Tubi",
+          "url": "https://tubitv.com",
+          "icon": "assets/icons/tubi.svg",
+          "background": "assets/backgrounds/tubi.svg",
+          "accent": "#FA382F"
+        },
+        {
+          "id": "roku-channel",
+          "name": "The Roku Channel",
+          "url": "https://therokuchannel.roku.com",
+          "icon": "assets/icons/roku-channel.svg",
+          "background": "assets/backgrounds/roku-channel.svg",
+          "accent": "#6F1AB1"
+        },
+        {
+          "id": "plex",
+          "name": "Plex",
+          "url": "https://watch.plex.tv",
+          "icon": "assets/icons/plex.svg",
+          "background": "assets/backgrounds/plex.svg",
+          "accent": "#E5A00D"
+        },
+        {
+          "id": "firefox",
+          "name": "Web Browser",
+          "url": "https://duckduckgo.com",
+          "icon": "assets/icons/firefox.svg",
+          "background": "assets/backgrounds/firefox.svg",
+          "accent": "#FF7139"
+        },
+        {
+        "id": "cbc-gem",
+        "name": "CBC Gem",
+        "url": "https://gem.cbc.ca",
+        "icon": "assets/icons/cbc-gem.svg",
+        "background": "assets/backgrounds/cbc-gem.svg",
+        "accent": "#E60A0A"
+      }
+      ]
+    },
+    {
+      "id": "live-sports",
+      "title": "Live Sports",
+      "apps": []
     }
   ]
 }
