@@ -28,8 +28,24 @@ async function loadApps() {
 }
 
 // ==== Render tiles ====
-function renderGrid(apps){
-    // TODO
+function createTile(app){
+    const tile = document.createElement('button');
+    tile.type = 'button';
+    tile.className = 'title';
+    tile.setAttribute('role', 'gridcell');
+    tile.dataset.id = app.id;
+
+    const icon = document.createElement('img');
+    icon.className = 'tile-icon';
+    icon.src = app.icon;
+    icon.alt = app.name;
+
+    //keeps tiles a sane size until style.css takes over
+    icon.width = 160;
+    icon.height = 160;
+
+    tile.appendChild(icon);
+    return tile;
 }
 
 // ==== Focus management / backdrop ====
