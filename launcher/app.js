@@ -83,7 +83,7 @@ function renderError(error){
     message.textContent = location.protocol === 'file:'
         ? 'Apps cannot load from a file. Serve the launcher folder from localhost and open that address.'
         : error.message;
-        
+
     document.getElementById('grid').replaceChildren(message);
 
 }
@@ -110,7 +110,12 @@ function launchApp(app){
 
 // ==== Init ====
 async function init() {
-    // TODO   
+    try{
+        renderGrid(await loadApps());
+    } catch (error) {
+        console.log(error);
+        renderError(error);
+    }
 }
 
 init();
