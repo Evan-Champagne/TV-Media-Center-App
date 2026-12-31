@@ -48,6 +48,26 @@ function createTile(app){
     return tile;
 }
 
+function createRow(row){
+    const section = document.createElement('section');
+    section.className = 'row';
+    section.dataset.id = row.id;
+
+    const title = document.createElement('h2');
+    title.className = 'row-title';
+    title.textContent = row.title;
+
+    // rendered even when empty, so the row keeps its place in the grid
+    const tiles = document.createElement('div');
+    tiles.className = 'row-tiles';
+    tiles.setAttribute('role', 'row');
+    tiles.setAttribute('aria-label', row.title);
+    tiles.append(...row.apps.map(createTile));
+
+    section.append(title, tiles);
+    return section;
+}
+
 // ==== Focus management / backdrop ====
 function setFocus(index){
     // TODO
