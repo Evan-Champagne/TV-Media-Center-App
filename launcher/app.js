@@ -44,7 +44,9 @@ function createTile(app){
     icon.width = 160;
     icon.height = 160;
 
-    tile.appendChild(icon);
+    tile.append(icon);
+    // buttons also fire click on Enter and Space
+    tile.addEventListener('click', () => launchApp(app));
     return tile;
 }
 
@@ -105,7 +107,8 @@ function initGamepad() {
 
 // ==== Launch a tile ====
 function launchApp(app){
-    // TODO
+    // same tab: kiosk mode has no tab bar to switch back with
+    window.location.assign(app.url);
 }
 
 // ==== Init ====
