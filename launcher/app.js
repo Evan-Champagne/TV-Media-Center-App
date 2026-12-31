@@ -68,6 +68,26 @@ function createRow(row){
     return section;
 }
 
+function renderGrid(apps){
+
+    document.getElementById('grid').replaceChildren(...apps.rows.map(createRow));
+
+}
+
+function renderError(error){
+
+    const message = document.createElement('p');
+    message.className = 'load-error';
+    message.setAttribute('role', 'alert');
+
+    message.textContent = location.protocol === 'file:'
+        ? 'Apps cannot load from a file. Serve the launcher folder from localhost and open that address.'
+        : error.message;
+        
+    document.getElementById('grid').replaceChildren(message);
+
+}
+
 // ==== Focus management / backdrop ====
 function setFocus(index){
     // TODO
